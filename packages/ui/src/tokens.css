@@ -1,0 +1,85 @@
+/**
+ * FLUX - Precision Data Brutalism tokens (Tailwind v4 @theme + CSS variables).
+ */
+
+:root {
+	/* Fluid type scale */
+	--text-xs: clamp(0.65rem, 0.6rem + 0.25vw, 0.75rem);
+	--text-sm: clamp(0.75rem, 0.7rem + 0.25vw, 0.875rem);
+	--text-base: clamp(0.875rem, 0.8rem + 0.35vw, 1rem);
+	--text-lg: clamp(1rem, 0.9rem + 0.5vw, 1.25rem);
+	--text-xl: clamp(1.25rem, 1.1rem + 0.75vw, 1.75rem);
+	--text-2xl: clamp(1.75rem, 1.5rem + 1.25vw, 2.5rem);
+	--text-3xl: clamp(2.5rem, 2rem + 2.5vw, 4rem);
+
+	/* Motion */
+	--ease-snap: cubic-bezier(0.32, 0.72, 0, 1);
+	--ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+	--ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+	--ease-in-out-circ: cubic-bezier(0.85, 0, 0.15, 1);
+	--duration-xs: 80ms;
+	--duration-sm: 200ms;
+	--duration-md: 320ms;
+	--duration-lg: 600ms;
+
+	/* Layout */
+	--sidebar-width: 240px;
+	--sidebar-collapsed: 56px;
+	--topbar-height: 48px;
+}
+
+@theme inline {
+	/* Color primitives */
+	--color-void: #0a0b0f;
+	--color-obsidian: #12141a;
+	--color-carbon: #1c1f29;
+	--color-slate: #2a2d3a;
+	--color-arc: #4f80ff;
+	--color-arc-dim: #1e3a7a;
+	--color-flux-amber: #ffb347;
+	--color-neon-mint: #00e5a0;
+	--color-solar: #ffb347;
+	--color-alert: #ff4d6d;
+	--color-snow: #f0f2f7;
+	--color-ash: #6b7290;
+
+	/* Semantic aliases */
+	--color-background: var(--color-void);
+	--color-surface-1: var(--color-obsidian);
+	--color-surface-2: var(--color-carbon);
+	--color-border: var(--color-slate);
+	--color-primary: var(--color-arc);
+	--color-primary-muted: var(--color-arc-dim);
+	--color-accent-load: var(--color-flux-amber);
+	--color-semantic-high: var(--color-neon-mint);
+	--color-semantic-mid: var(--color-solar);
+	--color-semantic-low: var(--color-alert);
+	--color-fg: var(--color-snow);
+	--color-fg-muted: var(--color-ash);
+
+	/* Typography - wired from Next.js `next/font` variables on <html> */
+	--font-display: var(--font-geist-display), ui-sans-serif, system-ui;
+	--font-sans: var(--font-inter-display), ui-sans-serif, system-ui;
+	--font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
+
+	/* Spacing scale (4px base) */
+	--spacing-1: 0.25rem;
+	--spacing-2: 0.5rem;
+	--spacing-3: 0.75rem;
+	--spacing-4: 1rem;
+	--spacing-6: 1.5rem;
+	--spacing-8: 2rem;
+	--spacing-12: 3rem;
+	--spacing-16: 4rem;
+	--spacing-24: 6rem;
+	--spacing-32: 8rem;
+
+	/* Radius */
+	--radius-sm: 6px;
+	--radius-md: 10px;
+	--radius-lg: 14px;
+
+	/* Shadows */
+	--shadow-glow-arc: 0 0 0 1px rgb(79 128 255 / 35%),
+		0 0 24px rgb(79 128 255 / 18%);
+}
